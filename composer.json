@@ -1,14 +1,14 @@
 {
   "require": {
     "craftcms/ckeditor": "^5.11.2",
-    "craftcms/cms": "^5.12.6",
-    "craftcms/feed-me": "^6.19.0",
+    "craftcms/cms": "^5.12.8",
+    "craftcms/feed-me": "^6.21.0",
     "mmikkel/retcon": "^3.2.3",
     "nystudio107/craft-retour": "5.0.14",
-    "nystudio107/craft-seomatic": "^5.1.25",
+    "nystudio107/craft-seomatic": "^5.1.26",
     "nystudio107/craft-vite": "^5.0.2",
-    "putyourlightson/craft-blitz": "^5.16.2",
-    "verbb/knock-knock": "^3.0.20",
+    "putyourlightson/craft-blitz": "^5.17.2",
+    "verbb/knock-knock": "^3.2.0",
     "vlucas/phpdotenv": "^5.6.0"
   },
   "require-dev": {

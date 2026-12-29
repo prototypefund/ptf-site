@@ -1,4 +1,4 @@
-dateModified: 1796983177
+dateModified: 1798543657
 elementSources:
   craft\elements\Entry:
     -
@@ -417,7 +417,7 @@ plugins:
     edition: standard
     enabled: true
     licenseKey: E3FLHMS038ASYZCMOT1N7IBT
-    schemaVersion: 5.16.0
+    schemaVersion: 5.17.0
     settings:
       apiKey: ''
       cacheActionRequests: false
@@ -559,7 +559,13 @@ plugins:
   knock-knock:
     edition: standard
     enabled: true
-    schemaVersion: 1.1.3
+    schemaVersion: 1.2.0
+    settings:
+      activityRetention: ''
+      checkInvalidLogins: false
+      invalidLoginWindowDuration: '3600'
+      lockoutDuration: ''
+      maxInvalidLogins: 10
   retcon:
     edition: standard
     enabled: true
